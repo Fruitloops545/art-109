@@ -1,0 +1,113 @@
+body {
+    font-size: 1em;
+    line-height: 1.5;
+    font-family: Georgia, serif;
+    background-color: #f6e7b9;
+    color: #553a26;
+    text-align: center;
+    animation: change-color 5s infinite alternate;
+}
+
+@keyframes change-color {
+    from {
+        background-color: #f6e7b9;
+    }
+    to {
+        background-color: #e8bca4;
+    }
+}
+
+header {
+    background-color: #805735;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 40px;
+    animation: tilt 2s infinite alternate;
+}
+
+@keyframes tilt {
+    from {
+        transform: rotate(-5deg);
+    }
+    to {
+        transform: rotate(5deg);
+    }
+}
+
+.potato-box, .about, .panic {
+    background-color: #fff4dc;
+    color: #553a26;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.potato {
+    font-size: 130px;
+    cursor: pointer;
+}
+
+.potato:hover {
+    animation: shake 0.1s infinite alternate;
+}
+
+@keyframes shake {
+    from {
+        transform: translateX(-8px) rotate(-10deg);
+    }
+    to {
+        transform: translateX(8px) rotate(10deg);
+    }
+}
+
+button {
+    background-color: #805735;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 15px;
+    transition: all 0.5s ease;
+}
+
+button:hover {
+    background-color: #ad4434;
+    transform: scale(1.1);
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+.loading {
+    background-color: #ad4434;
+    height: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    animation: stretch 3s infinite alternate;
+}
+
+@keyframes stretch {
+    from {
+        width: 10%;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+footer {
+    padding: 20px;
+    font-style: italic;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
