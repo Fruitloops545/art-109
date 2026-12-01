@@ -8,13 +8,14 @@
 /* respecting user font size preferences */
 html {
     font-size: 100%;
+    scroll-behavior: smooth;
 }
 
 /* General CSS*/
 body {
-    background-color: #f379c4;
+    background-color: hsl(0, 18%, 97%);
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 1.3rem;
+    font-size: 1.125rem;
     line-height: 1.6;
 }
 
@@ -24,7 +25,7 @@ header {
     margin-bottom: 3rem;
     background-color: #f4d796;
     background: #3F5EFB;
-background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+background-color: beige;
     border-bottom: 2px solid #070101;
     border-radius: 1rem;
     text-align: center;
@@ -40,7 +41,7 @@ header h1 {
 
 nav a {
     text-decoration: dotted underline;
-    color: #fff;
+    color: #050505;
     display: inline-block;
     font-size: 1.25rem;
     margin: 0 1rem;
@@ -51,22 +52,20 @@ nav a:hover {
     text-decoration: none;
 }
 main {
-   
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem;
 }
-
-.about-section, .contact-section {
+.about-content,
+.portfolio-content,
+.contact-content {
     margin-bottom: 5rem;
 }
 
-.about-section h2, .portfolio-section, .contact-section {
- max-width: 60rem;
-    margin: 2rem auto;
-    padding: 2rem;
-} 
-
-
-.about-section h2, .portfolio-section, .contact-section {
- margin: 2rem auto;
+.about-content h2,
+.portfolio-content h2,
+.contact-content h2 {
+    margin-bottom: 1rem;
 }
 
 
@@ -97,7 +96,7 @@ main {
 }
 
 .about-section {
-background-color: rgb(234, 244, 253);
+background-color: rgb(249, 251, 253);
 }
 
 
