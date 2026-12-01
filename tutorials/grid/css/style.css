@@ -1,0 +1,265 @@
+/*CSS resets*/
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+/* respecting user font size preferences */
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+
+/* General CSS*/
+body {
+    background-color: hsl(298, 32%, 52%);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+
+    header {
+    padding: 6rem;
+    margin-bottom: 3rem;
+    background-color: beige;
+    border-bottom: 2px solid #070101;
+    border-radius: 1rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+header h1 {
+    header h1 {
+    font-family: 'Chewy', cursive;
+    font-size: 6rem;
+    font-weight: normal;
+    margin-bottom: 1.25rem;
+    color: #68244d;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0px pink;
+    position: relative;
+    z-index: 1;
+}
+}
+
+header h1 {
+    font-size: 3.125rem;
+    margin-bottom: 1.25rem;
+}
+
+nav a {
+    text-decoration: dotted underline;
+    color: #050505;
+    display: inline-block;
+    font-size: 1.25rem;
+    margin: 0 1rem;
+}
+
+nav a:hover {
+    background-color: #90c5df;
+    text-decoration: none;
+}
+main {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.about-content,
+.portfolio-content,
+.contact-content {
+    margin-bottom: 5rem;
+}
+
+.about-content h2,
+.portfolio-content h2,
+.contact-content h2 {
+    margin-bottom: 1rem;
+}
+
+
+.portfolio-section {
+    margin-bottom: 5rem;
+
+
+}
+
+.portfolio-section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5rem; 
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    border: 2px solid #070101;
+
+}
+
+.portfolio-section h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.portfolio-section p {
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.about-section {
+background-color: rgb(249, 251, 253);
+}
+
+
+
+footer {
+    background-color: #68244d;
+    color: #fff;
+    text-align: end;
+    padding: 1.2rem;
+
+
+    
+    }
+
+    /* Animated colorful stars */
+
+.star-header h1 {
+    position: relative;
+    z-index: 1;
+}
+
+.star-header .star {
+    position: absolute;
+    font-size: 35px;
+    pointer-events: none;
+    animation: floating 5s ease-in-out infinite alternate;
+}
+
+.star-header .star:nth-child(1) {
+    color: hotpink;
+    top: 15%;
+    left: 10%;
+}
+
+.star-header .star:nth-child(2) {
+    color: mediumpurple;
+    top: 70%;
+    left: 20%;
+    animation-duration: 7s;
+}
+
+.star-header .star:nth-child(3) {
+    color: orange;
+    top: 15%;
+    left: 75%;
+    font-size: 25px;
+}
+
+.star-header .star:nth-child(4) {
+    color: skyblue;
+    top: 60%;
+    left: 85%;
+    animation-duration: 4s;
+}
+
+.star-header .star:nth-child(5) {
+    color: mediumseagreen;
+    top: 75%;
+    left: 50%;
+    font-size: 20px;
+}
+
+.star-header .star:nth-child(6) {
+    color: violet;
+    top: 10%;
+    left: 40%;
+    animation-duration: 6s;
+}
+
+/* Star movement */
+
+@keyframes floating {
+    0% {
+        transform: translateY(-15px) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(25px) rotate(180deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .star-header .star {
+        animation: none;
+    }
+}
+
+.star-header h1 {
+    font-family: 'Chewy', cursive;
+    font-size: 6rem;
+    font-weight: normal;
+    color: #68244d;
+    letter-spacing: 2px;
+    text-shadow: 4px 4px 0px pink;
+    position: relative;
+    z-index: 1;
+}
+
+/* Portfolio artwork cards */
+
+.portfolio-item {
+    background-color: beige;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px #68244d;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.portfolio-item h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #68244d;
+}
+
+.portfolio-item p {
+    margin: 0;
+    color: #333;
+}
+
+.about-section {
+    background-color: white;
+    border-radius: 25px;
+    padding: 40px;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    font-family: 'Chewy', cursive;
+    font-size: 3rem;
+    font-weight: normal;
+    color: #68244d;
+    text-shadow: 3px 3px 0px pink;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    text-align: center;
+    color: #333333;
+}
