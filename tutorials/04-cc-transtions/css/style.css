@@ -13,14 +13,18 @@ body {
     }
 }
 .title {
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-align: center;
     margin: 80px auto;
+    animation: skew 3s infinite alternate;
 }
-
 @keyframes skew {
-    0% {transform: skewX(0deg, 0deg);}
-    100% {transform: skewX(30deg, 30deg);}
+    0% {
+        transform: skew(0deg, 0deg);
+    }
+    100% {
+        transform: skew(30deg, 30deg);
+    }
 }
 .square {
     background-color: aquamarine;
@@ -50,7 +54,7 @@ body {
     margin: 50px auto;
     display: inline-block;
     width: 100px;
-    transition: all. 5s;
+    transition: all 0.5s ease;
 }
 
 .button:hover {
@@ -67,7 +71,10 @@ body {
 }
 
 @keyframes stretch {
-
-    0% {width: 100px;}
-    100% {width: 100vw;}
+    0% {
+        width: 100px;
+    }
+    100% {
+        width: 100%;
+    }
 }
