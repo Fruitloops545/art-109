@@ -1,0 +1,46 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: monospace;
+    text-align: center;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+button {
+    background-color: white;
+    color: black;
+    padding: 12px 20px;
+    border: 2px solid black;
+    box-shadow: 4px 4px black;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: hotpink;
+}
+
+.buttons {
+    position: relative;
+    z-index: 1000;
+}
+
+.spam {
+    position: absolute;
+    pointer-events: none;
+}
+
+.spam-text {
+    background-color: yellow;
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+}
