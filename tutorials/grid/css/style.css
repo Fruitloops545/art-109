@@ -263,3 +263,31 @@ footer {
     text-align: center;
     color: #333333;
 }
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #68244d;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.navbar a {
+    font-family: 'Chewy', cursive;
+    font-size: 1.5rem;
+    color: #68244d;
+    background-color: pink;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #ffe6a1;
+    transform: scale(1.1);
+    box-shadow: 3px 3px 0px hotpink;
+}
