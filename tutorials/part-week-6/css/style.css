@@ -1,0 +1,95 @@
+
+body {
+    background-color: #090909;
+    color: darkred;
+    font-family: "Courier New", monospace;
+    text-align: center;
+    padding-top: 70px;
+    overflow: hidden;
+    transition: background-color 1s;
+}
+
+h1 {
+    font-size: 45px;
+    letter-spacing: 5px;
+    text-shadow: 3px 3px 10px red;
+}
+
+p {
+    color: gray;
+}
+
+.toggles {
+    width: 300px;
+    margin: 50px auto;
+}
+
+label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: lightgray;
+    margin: 25px 0;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 50px;
+    height: 25px;
+    background: #333;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    background: gray;
+    border-radius: 50%;
+    top: 3px;
+    left: 3px;
+    transition: 0.3s;
+}
+
+input[type="checkbox"]:checked {
+    background: darkred;
+}
+
+input[type="checkbox"]:checked::before {
+    transform: translateX(25px);
+    background: white;
+}
+
+.spooky-image {
+    position: fixed;
+    width: 200px;
+    pointer-events: none;
+}
+
+.scare {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    background: black;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+button {
+    background: black;
+    color: gray;
+    border: 1px solid gray;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    color: red;
+    border-color: red;
+}

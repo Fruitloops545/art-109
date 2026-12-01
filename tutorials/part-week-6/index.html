@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Don't Touch Anything</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>DON'T TOUCH ANYTHING.</h1>
+
+    <p>You were not supposed to find this page.</p>
+
+    <div class="toggles">
+
+        <label>
+            The lights
+            <input type="checkbox" onchange="lights(this)">
+        </label>
+
+        <label>
+            Someone is here
+            <input type="checkbox" onchange="showEyes(this)">
+        </label>
+
+        <label>
+            Don't look behind you
+            <input type="checkbox" onchange="showGhost(this)">
+        </label>
+
+        <label>
+            DO NOT TOUCH
+            <input type="checkbox" onchange="jumpScare(this)">
+        </label>
+
+    </div>
+
+    <p id="message">You're alone... for now.</p>
+
+    <div id="haunted"></div>
+
+    <button onclick="resetPage()">Reset</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
