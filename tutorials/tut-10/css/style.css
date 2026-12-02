@@ -1,0 +1,176 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #29163f;
+    color: #f5eaff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 25px 40px;
+    background-color: #382052;
+}
+
+/* Bubbly name */
+
+h1 {
+    font-family: 'Lilita One', cursive;
+    font-size: 48px;
+    color: #e4b7ff;
+    margin: 0;
+    letter-spacing: 1px;
+    text-shadow: 3px 4px #9256c7,
+                 6px 7px #140b25;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #f5eaff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d29aff;
+}
+
+/* Main content */
+
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 70px auto;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #dfb9ff;
+    font-size: 28px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Portfolio gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.project {
+    background-color: #e9d8ff;
+    color: #42245f;
+    padding: 12px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 15px #b77bff;
+}
+
+.project img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.project h3 {
+    margin: 10px 0 5px;
+}
+
+.project p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Lightbox */
+
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(72, 32, 110, 0.92);
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    z-index: 100;
+}
+
+.lightbox-content {
+    width: 75%;
+    text-align: center;
+}
+
+#large-image {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: 10px;
+}
+
+#lightbox button {
+    background-color: #29163f;
+    color: white;
+    border: none;
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    header {
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        width: 90%;
+        margin: 35px auto;
+    }
+}
