@@ -695,3 +695,28 @@ header h1 {
     color: #7954a1;
     font-size: 0.65em;
 }
+
+/* FLOATING PARTICLE BACKGROUND */
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+#particle-background {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+header {
+    background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #particle-background {
+        display: none;
+    }
+}
