@@ -46,3 +46,35 @@ document.addEventListener("keydown", (event) => {
         lightbox.style.display = "none";
     }
 });
+
+const popPhotos = document.querySelectorAll(
+    ".pop-gallery img"
+);
+
+const popPopup = document.getElementById("pop-popup");
+const popFullImage = document.getElementById("pop-full-image");
+const popClose = document.getElementById("pop-close");
+
+popPhotos.forEach(photo => {
+    photo.addEventListener("click", () => {
+        popPopup.style.display = "flex";
+        popFullImage.src = photo.src;
+        popFullImage.alt = photo.alt;
+    });
+});
+
+popClose.addEventListener("click", () => {
+    popPopup.style.display = "none";
+});
+
+popPopup.addEventListener("click", event => {
+    if (event.target === popPopup) {
+        popPopup.style.display = "none";
+    }
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        popPopup.style.display = "none";
+    }
+});
