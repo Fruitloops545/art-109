@@ -1,7 +1,7 @@
 
 // Connect to the WebSocket server
 
-const socket = io({
+const socket = io("https://art-109-37d9.onrender.com", {
     transports: ["websocket"]
 });
 
