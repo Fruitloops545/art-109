@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Doodle Room</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="decorations" aria-hidden="true">
+        <span>✦</span>
+        <span>✳</span>
+        <span>☆</span>
+        <span>♡</span>
+        <span>✷</span>
+        <span>⚡</span>
+    </div>
+
+    <nav>
+        <div class="logo">✳ THE DOODLE ROOM</div>
+
+        <div class="online">
+            <span id="status">Connecting...</span>
+            <span id="artistCount">0</span> artists online
+        </div>
+    </nav>
+
+    <header>
+
+        <p class="small-title">WELCOME TO YOUR CREATIVE SPACE</p>
+
+        <h1>THE DOODLE<br><span>ROOM.</span></h1>
+
+        <p class="subtitle">Different minds. One canvas.</p>
+
+        <p class="description">
+            Forget the rules. Forget the grades.
+            Grab a brush and create something together.
+        </p>
+
+    </header>
+
+    <main>
+
+        <section class="drawing-room">
+
+            <div class="room-header">
+                <h2>THE SHARED CANVAS</h2>
+                <span>● LIVE DRAWING</span>
+            </div>
+
+            <div class="toolbar">
+
+                <div class="palette">
+
+                    <button class="swatch" style="background:#17171c"
+                        onclick="setColor('#17171c')" aria-label="Black"></button>
+
+                    <button class="swatch" style="background:#b49aff"
+                        onclick="setColor('#b49aff')" aria-label="Purple"></button>
+
+                    <button class="swatch" style="background:#d4ff47"
+                        onclick="setColor('#d4ff47')" aria-label="Lime"></button>
+
+                    <button class="swatch" style="background:#ff79b8"
+                        onclick="setColor('#ff79b8')" aria-label="Pink"></button>
+
+                    <button class="swatch" style="background:#55b9ff"
+                        onclick="setColor('#55b9ff')" aria-label="Blue"></button>
+
+                    <button class="swatch" style="background:#ff934f"
+                        onclick="setColor('#ff934f')" aria-label="Orange"></button>
+
+                    <input type="color" id="customColor"
+                        value="#17171c" aria-label="Custom color">
+
+                </div>
+
+                <label>
+                    Brush size
+                    <input type="range" id="brushSize"
+                        min="1" max="40" value="6">
+                </label>
+
+                <button onclick="useBrush()">✎ Brush</button>
+
+                <button onclick="useEraser()">Eraser</button>
+
+                <button id="neonButton" onclick="toggleNeon()">
+                    ⚡ Neon
+                </button>
+
+            </div>
+
+            <p id="toolStatus">Tool: Brush</p>
+
+            <canvas id="canvas" width="1200" height="650"></canvas>
+
+            <div class="bottom-tools">
+
+                <button onclick="clearCanvas()">
+                    Clear Canvas
+                </button>
+
+                <button class="save" onclick="saveArtwork()">
+                    ↓ Save Artwork
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="challenge">
+
+            <p class="small-title">✦ CREATIVE CHALLENGE</p>
+
+            <h2 id="prompt">
+                Draw what your mood looks like today.
+            </h2>
+
+            <p>No rules. No grades. Just create.</p>
+
+            <button onclick="newPrompt()">
+                ↻ Shuffle Prompt
+            </button>
+
+        </section>
+
+        <section class="about">
+
+            <h2>MAKE ART. NOT STRESS.</h2>
+
+            <p>
+                The Doodle Room is a space to express yourself,
+                connect with others, and take a creative break.
+                You don't have to be an artist to make art.
+            </p>
+
+            <p>
+                Respect other artists and their work.
+                Create together, not against each other.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        YOUR SPACE. YOUR ART. YOUR EXPRESSION.
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
