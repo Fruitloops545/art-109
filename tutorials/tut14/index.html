@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Little Art Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="decorations" aria-hidden="true">
+        <span>🎨</span>
+        <span>🖍️</span>
+        <span>⭐</span>
+        <span>🖌️</span>
+        <span>🌈</span>
+        <span>✏️</span>
+    </div>
+
+    <header>
+        <p class="welcome">Welcome, little artists!</p>
+
+        <h1>
+            <span>Little</span>
+            <span>Art</span>
+            <span>Club!</span>
+        </h1>
+
+        <p>Little hands, BIG imaginations!</p>
+
+        <nav>
+            <a href="#drawing">🎨 Draw</a>
+            <a href="#colors">🌈 Mix Colors</a>
+            <a href="#monster">👾 Make a Monster</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="drawing">
+            <h2>🎨 Drawing Station</h2>
+            <p>There is no wrong way to make art!</p>
+
+            <div class="tools">
+                <button class="color" style="background:#ff6699" onclick="setColor('#ff6699')" aria-label="Pink"></button>
+                <button class="color" style="background:#ff9933" onclick="setColor('#ff9933')" aria-label="Orange"></button>
+                <button class="color" style="background:#ffdc45" onclick="setColor('#ffdc45')" aria-label="Yellow"></button>
+                <button class="color" style="background:#65c99a" onclick="setColor('#65c99a')" aria-label="Green"></button>
+                <button class="color" style="background:#65b5ff" onclick="setColor('#65b5ff')" aria-label="Blue"></button>
+                <button class="color" style="background:#a88bea" onclick="setColor('#a88bea')" aria-label="Purple"></button>
+                <button class="color" style="background:#333333" onclick="setColor('#333333')" aria-label="Black"></button>
+            </div>
+
+            <canvas id="drawingCanvas" width="800" height="400"></canvas>
+
+            <div class="tools">
+                <label>
+                    Brush Size
+                    <input type="range" id="brushSize" min="2" max="40" value="8">
+                </label>
+
+                <button onclick="erase()">Eraser</button>
+                <button onclick="clearCanvas()">Start Over</button>
+            </div>
+        </section>
+
+        <section id="colors">
+            <h2>🌈 Magic Color Lab</h2>
+            <p>What happens when two colors meet?</p>
+
+            <div class="mixing">
+                <input type="color" id="colorOne" value="#ff0000" aria-label="First color">
+                <strong>+</strong>
+                <input type="color" id="colorTwo" value="#0000ff" aria-label="Second color">
+                <strong>=</strong>
+                <div id="mixedColor"></div>
+            </div>
+
+            <button onclick="mixColors()">Mix My Colors!</button>
+        </section>
+
+        <section id="monster">
+            <h2>👾 Make a Silly Monster</h2>
+            <p>Every monster is special!</p>
+
+            <div id="monsterBody">
+                <div id="monsterEyes">👀</div>
+                <div id="monsterMouth">◡</div>
+            </div>
+
+            <div class="tools">
+                <button onclick="changeBody()">Body Color</button>
+                <button onclick="changeEyes()">Eyes</button>
+                <button onclick="changeMouth()">Mouth</button>
+            </div>
+        </section>
+
+        <section class="surprise">
+            <h2>Need a little magic?</h2>
+            <button onclick="surprise()">✨ Surprise Me!</button>
+            <p id="message">You are an amazing artist!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        Made for little artists with big dreams! 💜
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
