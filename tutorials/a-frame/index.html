@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My World as an Artist</title>
+
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+<body>
+
+<a-scene background="color: #e8def8">
+
+    <!-- Artwork images -->
+    <a-assets>
+        <img id="art1" src="assets/art1.jpg">
+        <img id="art2" src="assets/art2.jpg">
+        <img id="art3" src="assets/art3.jpg">
+        <img id="art4" src="assets/art4.jpg">
+        <img id="art5" src="assets/art5.jpg">
+    </a-assets>
+
+    <!-- Floor -->
+    <a-plane
+        position="0 0 0"
+        rotation="-90 0 0"
+        width="16"
+        height="16"
+        color="#f5f5f5">
+    </a-plane>
+
+    <!-- Gallery walls -->
+    <a-box position="0 3 -8"
+        width="16" height="6" depth="0.2"
+        color="#c9b6e4">
+    </a-box>
+
+    <a-box position="-8 3 0"
+        width="0.2" height="6" depth="16"
+        color="#c9b6e4">
+    </a-box>
+
+    <a-box position="8 3 0"
+        width="0.2" height="6" depth="16"
+        color="#c9b6e4">
+    </a-box>
+
+    <a-box position="0 3 8"
+        width="16" height="6" depth="0.2"
+        color="#c9b6e4">
+    </a-box>
+
+    <!-- Welcome title -->
+    <a-text
+        value="GUADALUPE'S WORLD AS AN ARTIST"
+        position="0 4.5 -7.8"
+        align="center"
+        color="#39254f"
+        width="14">
+    </a-text>
+
+    <a-text
+        value="A little piece of my creative journey at SJSU"
+        position="0 3.9 -7.8"
+        align="center"
+        color="#39254f"
+        width="8">
+    </a-text>
+
+    <!-- Artwork 1 -->
+    <a-entity position="-3.5 2.3 -7.8">
+
+        <a-plane width="3.3" height="2.8"
+            color="#b99a59">
+        </a-plane>
+
+        <a-image src="#art1"
+            position="0 0 0.02"
+            width="3" height="2.5">
+        </a-image>
+
+        <a-text value="Artwork 01"
+            position="0 -1.7 0.03"
+            align="center"
+            color="#39254f"
+            width="5">
+        </a-text>
+
+    </a-entity>
+
+    <!-- Artwork 2 -->
+    <a-entity position="3.5 2.3 -7.8">
+
+        <a-plane width="3.3" height="2.8"
+            color="#b99a59">
+        </a-plane>
+
+        <a-image src="#art2"
+            position="0 0 0.02"
+            width="3" height="2.5">
+        </a-image>
+
+        <a-text value="Artwork 02"
+            position="0 -1.7 0.03"
+            align="center"
+            color="#39254f"
+            width="5">
+        </a-text>
+
+    </a-entity>
+
+    <!-- Artwork 3: Left wall -->
+    <a-entity position="-7.8 2.5 0"
+        rotation="0 90 0">
+
+        <a-plane width="3.3" height="2.8"
+            color="#b99a59">
+        </a-plane>
+
+        <a-image src="#art3"
+            position="0 0 0.02"
+            width="3" height="2.5">
+        </a-image>
+
+        <a-text value="Artwork 03"
+            position="0 -1.7 0.03"
+            align="center"
+            color="#39254f"
+            width="5">
+        </a-text>
+
+    </a-entity>
+
+    <!-- Artwork 4: Right wall -->
+    <a-entity position="7.8 2.5 0"
+        rotation="0 -90 0">
+
+        <a-plane width="3.3" height="2.8"
+            color="#b99a59">
+        </a-plane>
+
+        <a-image src="#art4"
+            position="0 0 0.02"
+            width="3" height="2.5">
+        </a-image>
+
+        <a-text value="Artwork 04"
+            position="0 -1.7 0.03"
+            align="center"
+            color="#39254f"
+            width="5">
+        </a-text>
+
+    </a-entity>
+
+    <!-- Artwork 5: Back wall -->
+    <a-entity position="0 2.5 7.8"
+        rotation="0 180 0">
+
+        <a-plane width="3.3" height="2.8"
+            color="#b99a59">
+        </a-plane>
+
+        <a-image src="#art5"
+            position="0 0 0.02"
+            width="3" height="2.5">
+        </a-image>
+
+        <a-text value="Artwork 05"
+            position="0 -1.7 0.03"
+            align="center"
+            color="#39254f"
+            width="5">
+        </a-text>
+
+    </a-entity>
+
+    <!-- Lighting -->
+    <a-light type="ambient"
+        color="#ffffff"
+        intensity="0.9">
+    </a-light>
+
+    <a-light type="directional"
+        position="0 5 3"
+        intensity="0.6">
+    </a-light>
+
+    <!-- Visitor camera -->
+    <a-camera
+        position="0 1.6 0"
+        wasd-controls="acceleration: 15"
+        look-controls>
+    </a-camera>
+
+</a-scene>
+
+</body>
+</html>
